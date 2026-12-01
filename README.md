@@ -2,7 +2,7 @@
 
 An end-to-end Business Intelligence project analyzing **48,620 order line items** across **21,350 orders** (2015) using **PostgreSQL**, **Talend Open Studio**, and **Power BI**. The pipeline extracts raw CSV sales data into a staging database (`pizza_source`), transforms it via Talend ETL jobs into a Star Schema data warehouse (`pizza_dw`), and visualizes key revenue and ordering trends in an interactive Power BI dashboard.
 
-![Pizza Sales Power BI Dashboard](bi_dashboard/dashboard_preview.png)
+![Pizza Sales Power BI Dashboard](bi_dashboard/dashboard.png)
 
 ## Tech Stack & Architecture
 * **Database:** PostgreSQL (`pizza_source` staging & `pizza_dw` Star Schema: `fact_sales`, `dim_date`, `dim_order`, `dim_pizza`)
