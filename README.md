@@ -14,4 +14,4 @@ An end-to-end Business Intelligence project analyzing **48,620 order line items*
 * `database/` - PostgreSQL DDL scripts
 * `etl_talend/` - Exported Talend ETL jobs
 * `bi_dashboard/` - Power BI report (`.pbix`), DAX measures, and dashboard screenshot
-* `docs/` - Full project documentation ([View PDF](docs/PizzaSales_BI_Project.pdf))
+* `docs/` - Full project documentation ([View PDF](docs/Pizza_Sales_Dashboard.pbix))
