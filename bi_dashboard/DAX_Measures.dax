@@ -1,0 +1,15 @@
+-- ============================================================================
+-- Power BI DAX Measures - Pizza Sales BI Project
+-- ============================================================================
+
+Total Revenue = 
+SUM(fact_sales[total_price])
+
+Total Orders = 
+DISTINCTCOUNT(fact_sales[order_id])
+
+Total Quantity = 
+SUM(fact_sales[quantity])
+
+Avg Order Value = 
+DIVIDE([Total Revenue], [Total Orders], 0)
